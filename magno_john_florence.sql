@@ -108,7 +108,7 @@ SELECT *
 FROM customers
 WHERE city IN ('Bohol','Tagbilaran')
 AND join_date <= '2025-02-28'
-AND membership IN ('Silver','Bronze');
+AND membership_level IN ('Silver','Bronze');
 
 -- Query 10
 -- Select all customers except those whose customer_id is 1, 4, or 6, and who joined after February 2025.
@@ -122,8 +122,8 @@ AND join_date <= '2025-02-28';
 SELECT *
 FROM customers
 WHERE join_date BETWEEN '2025-04-01' AND '2025-04-30'
-AND address IN ('Cebu','Bohol')
-AND membership <> 'Bronze';
+AND city IN ('Cebu','Bohol')
+AND membership_level <> 'Bronze';
 
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;

@@ -115,7 +115,7 @@ AND membership_level IN ('Silver','Bronze');
 SELECT *
 FROM customers
 WHERE customer_id NOT IN (1,4,6)
-AND join_date <= '2025-02-28';
+AND join_date > '2025-02-28';
 
 -- Query 11
 -- List customers who joined in April 2025, are from Cebu or Bohol, and are not Bronze members.
